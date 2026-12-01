@@ -1,0 +1,17 @@
+:root{--ink:#0b1430;--panel:#13275a;--text:#e8efff;--gold:#ffcf4a;--red:#d62839}
+*{box-sizing:border-box}
+html{background:var(--ink) url("background.jpg") center top / cover fixed}
+body{margin:0;color:var(--text);font:17px/1.6 "Trebuchet MS",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 22px 60px;background:rgba(11,20,48,.88);min-height:100vh}
+h1{font-size:34px;line-height:1.15;margin:.3em 0 .2em;color:#fff}
+h2{font-size:22px;margin:1.6em 0 .4em;color:var(--gold)}
+a{color:var(--gold)}
+.muted{opacity:.7;font-size:15px}
+.back{margin:0;font-size:15px}
+.banner{width:100%;border-radius:14px;display:block;margin:0 0 18px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+.btn{display:inline-block;padding:12px 20px;border-radius:14px;background:var(--red);color:#fff;text-decoration:none;font-weight:bold;box-shadow:0 4px 0 #7a0f1c}
+.btn.alt{background:var(--panel);box-shadow:0 4px 0 #0a1636}
+.shots{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.shots img{height:300px;border-radius:12px}
+footer{margin-top:40px;font-size:14px;opacity:.7}
