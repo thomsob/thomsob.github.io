@@ -8,7 +8,7 @@ redirect_from:
 
 # Morse Code Torch Privacy Policy
 
-_Last updated: 3 November 2026_
+_Last updated: 21 December 2026_
 
 Morse Code Torch doesn't collect, store or share any personal information.
 
@@ -16,7 +16,7 @@ Morse Code Torch doesn't collect, store or share any personal information.
 
 - **No data collection.** The app has no accounts, analytics, advertising or tracking, and doesn't connect to any server of its own.
 - **Settings stay on your iPhone.** The app remembers your chosen mode, brightness, speeds and Morse message so they're there next time. These are stored only on your device, and are deleted when you delete the app.
-- **No photos or video.** The app uses the camera's light only. It never turns on the camera, so it can't capture images, video or sound.
+- **Microphone and camera only while decoding.** Sending Morse uses only the camera's light. Decode mode, when you start it, listens through the microphone or watches through the camera to read Morse. The sound or picture is checked on your iPhone as it arrives, and is never recorded, stored or sent anywhere. The app asks your permission the first time, and you can turn either off in Settings.
 - **Messages stay on your iPhone.** The Morse messages you type or tap are flashed by the light and never sent anywhere.
 
 ## Purchases
